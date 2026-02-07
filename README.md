@@ -1,2 +1,5 @@
 # INTRODUCTION-TO-ALGORITHMS
-INTRODUCTION TO ALGORITHMS - THOMAS H. CORMEN
+
+Implementation of algorithms from "Introduction to Algorithms" by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein.
+
+Currently includes: Insertion Sort
